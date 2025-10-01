@@ -1,0 +1,50 @@
+{
+  "kind": "collectionType",
+  "collectionName": "convenios",
+  "info": {
+    "singularName": "convenio",
+    "pluralName": "convenios",
+    "displayName": "Convenio"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "url": {
+      "type": "string"
+    },
+    "titulo": {
+      "type": "string"
+    },
+    "descripcion": {
+      "type": "text"
+    },
+    "imagen": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "icono_convenio": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "categoria": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::categoria.categoria"
+    },
+    "iconosbeneficios": {
+      "type": "component",
+      "component": "reutilizable.icono",
+      "repeatable": true
+    }
+  }
+}

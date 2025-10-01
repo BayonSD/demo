@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_top_benefits_imagens",
+  "info": {
+    "displayName": "imagen"
+  },
+  "options": {},
+  "attributes": {
+    "src": {
+      "type": "string"
+    },
+    "alt": {
+      "type": "string"
+    },
+    "descripcion": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

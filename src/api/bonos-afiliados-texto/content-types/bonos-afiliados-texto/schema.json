@@ -1,0 +1,23 @@
+{
+  "kind": "singleType",
+  "collectionName": "bonos_afiliados_textos",
+  "info": {
+    "singularName": "bonos-afiliados-texto",
+    "pluralName": "bonos-afiliados-textos",
+    "displayName": "BonosAfiliadosTextos"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titulo": {
+      "type": "component",
+      "component": "titulo.titulo",
+      "repeatable": true
+    },
+    "descripcion": {
+      "type": "text"
+    }
+  }
+}

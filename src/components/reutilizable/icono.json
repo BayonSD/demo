@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_reutilizable_iconos",
+  "info": {
+    "displayName": "Icono"
+  },
+  "options": {},
+  "attributes": {
+    "icono": {
+      "type": "enumeration",
+      "default": "mdi:tooth-outline",
+      "enum": [
+        "mdi:tooth-outline",
+        "mdi:fire",
+        "mdi:glasses",
+        "mdi:heart-multiple",
+        "mdi:baby-face-outline",
+        "mdi:flower-outline",
+        "mdi:school-outline",
+        "mdi:medical-bag",
+        "mdi:hand-heart-outline",
+        "mdi:percent-outline",
+        "mdi:ticket-outline",
+        "mdi:currency-usd",
+        "mdi:handshake-outline",
+        "mdi:gift-outline",
+        "mdi:hand-coin-outline",
+        "mdi:bed-outline",
+        "mdi:account-group-outline",
+        "mdi:store-outline",
+        "mdi:airplane",
+        "mdi:pine-tree"
+      ]
+    },
+    "texto": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "bonos_afiliados",
+  "info": {
+    "singularName": "bonos-afiliado",
+    "pluralName": "bonos-afiliados",
+    "displayName": "BonosAfiliados"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titulo": {
+      "type": "string"
+    },
+    "subtitulo": {
+      "type": "string"
+    },
+    "monto": {
+      "type": "string"
+    },
+    "imagen": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "icono": {
+      "type": "component",
+      "component": "reutilizable.icono",
+      "repeatable": true
+    }
+  }
+}

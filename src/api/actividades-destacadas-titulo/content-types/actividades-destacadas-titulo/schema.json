@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "actividades_destacadas_titulos",
+  "info": {
+    "singularName": "actividades-destacadas-titulo",
+    "pluralName": "actividades-destacadas-titulos",
+    "displayName": "ActividadesDestacadasTitulo"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titulo": {
+      "type": "component",
+      "component": "titulo.titulo",
+      "repeatable": true
+    },
+    "secundario": {
+      "type": "component",
+      "component": "titulo.titulo",
+      "repeatable": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "top_beneficios_titulos",
+  "info": {
+    "singularName": "top-beneficios-titulo",
+    "pluralName": "top-beneficios-titulos",
+    "displayName": "TopBeneficiosTitulo"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titulo": {
+      "type": "component",
+      "component": "titulo.titulo",
+      "repeatable": false
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "top_beneficios_beneficios",
+  "info": {
+    "singularName": "top-beneficios-beneficio",
+    "pluralName": "top-beneficios-beneficios",
+    "displayName": "TopBeneficios-Beneficios"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "beneficios": {
+      "type": "component",
+      "component": "top-benefits.beneficio-destacado",
+      "repeatable": true
+    }
+  }
+}

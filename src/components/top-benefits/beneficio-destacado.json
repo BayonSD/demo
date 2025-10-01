@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_top_benefits_beneficio_destacados",
+  "info": {
+    "displayName": "beneficio-destacado"
+  },
+  "options": {},
+  "attributes": {
+    "titulo": {
+      "type": "string"
+    },
+    "descripcion": {
+      "type": "richtext"
+    },
+    "link": {
+      "type": "string"
+    },
+    "imagen": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "ruta": {
+      "type": "string"
+    },
+    "icono": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

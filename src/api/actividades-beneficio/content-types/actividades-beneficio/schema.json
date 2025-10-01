@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "actividades_beneficios",
+  "info": {
+    "singularName": "actividades-beneficio",
+    "pluralName": "actividades-beneficios",
+    "displayName": "ActividadesDestacadas"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titulo": {
+      "type": "string"
+    },
+    "descripcion": {
+      "type": "text"
+    },
+    "imagen": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "descripcionImagen": {
+      "type": "string"
+    },
+    "ruta": {
+      "type": "string"
+    },
+    "icono": {
+      "type": "component",
+      "component": "reutilizable.icono",
+      "repeatable": false
+    }
+  }
+}

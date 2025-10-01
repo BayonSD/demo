@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "categorias_titulos",
+  "info": {
+    "singularName": "categorias-titulo",
+    "pluralName": "categorias-titulos",
+    "displayName": "CategoriasTitulo"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titulo": {
+      "type": "component",
+      "component": "titulo.titulo",
+      "repeatable": false
+    }
+  }
+}
